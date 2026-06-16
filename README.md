@@ -169,4 +169,4 @@ This project is open source and available for learning purposes.
 
 ---
 
-**Author:** Vimal Kumar M — BE CSE Final Year | [GitHub](https://github.com/vimal-kumarm) · [LinkedIn](https://www.linkedin.com/in/vimalkumar-m-1a0a812a6)
+**Author:** Vimalkumar M — BE CSE Final Year | [GitHub](https://github.com/vimal-kumarm) · [LinkedIn](https://www.linkedin.com/in/vimalkumar-m-1a0a812a6)
